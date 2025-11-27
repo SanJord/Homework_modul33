@@ -17,12 +17,11 @@ with DAG(
 ) as dag:
     pipeline = BashOperator(
         task_id='pipeline',
-        bash_command='cd /home/san/airflow-docker/airflow_hw && python modules/pipeline.py'
+        bash_command='cd /opt/airflow/airflow_hw && python modules/pipeline.py'
     )
     predict = BashOperator(
         task_id='predict',
-        bash_command='cd /home/san/airflow-docker/airflow_hw && python modules/predict.py'
+        bash_command='cd /opt/airflow/airflow_hw && python modules/predict.py'
     )
-
 
     pipeline >> predict

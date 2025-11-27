@@ -9,7 +9,7 @@ import json
 
 
 def load_model():
-    model_files = glob.glob('G:/Users/pycharm/module33_homework/airflow_hw/data/models/cars_pipe_*.pkl')
+    model_files = glob.glob('data/models/cars_pipe_*.pkl')
 
     if not model_files:
         raise FileNotFoundError("No model files found")
@@ -24,7 +24,7 @@ def load_model():
 
 def load_test_data():
     test_data = []
-    test_folder = 'G:/Users/pycharm/module33_homework/airflow_hw/data/test/'
+    test_folder = 'data/test/'
 
 
     for file in os.listdir(test_folder):
